@@ -125,6 +125,6 @@ If I had more time, I would like to:
 
 ## Demo: 3–5 minute video
 
-I will add a demo video link after recording a walkthrough of the application.
+## Demo: 3–5 minute video
 
-**Demo link:** [Watch my project demonstration](https://drive.google.com/file/d/1G94qK9a36FUBwaDXzgC1p_7tp5E2DidF/view?usp=sharing)
+[Watch my project demonstration](https://drive.google.com/file/d/1G94qK9a36FUBwaDXzgC1p_7tp5E2DidF/view?usp=sharing)
