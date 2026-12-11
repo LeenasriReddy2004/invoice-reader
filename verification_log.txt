@@ -1,0 +1,40 @@
+TEST 4 – DUPLICATE INVOICE DETECTION
+
+Files tested:
+- sample_invoice.pdf
+- sample_invoice_duplicate.pdf
+
+Expected result:
+The application should identify the second invoice as a possible duplicate.
+
+Actual result:
+The application displayed "Possible duplicate invoice" for the copied invoice.
+
+Status: PASSED
+
+Observation:
+The duplicate invoice was correctly flagged for human review.
+ 
+
+TEST 5 – MESSY INVOICE VALIDATION
+
+File tested:
+- messy_invoice_test.pdf
+
+Expected result:
+The application should identify the incorrect grand total and flag the invoice for human review.
+
+Actual result:
+The application extracted:
+- Subtotal: 3000.00
+- Tax: 540.00
+- Grand Total: 4000.00
+
+It displayed the warnings:
+- Possible duplicate invoice
+- Subtotal plus tax does not match the grand total.
+
+Status: PASSED
+
+Observation:
+The application correctly identified the mismatch because 3000 + 540 = 3540, not 4000. The invoice was flagged for human review.
